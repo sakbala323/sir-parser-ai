@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+uploads/
+output/
+
+*.xlsx
+*.log
+
+.paddlex/
+.paddleocr/
+
+.env
